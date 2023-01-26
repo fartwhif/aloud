@@ -138,8 +138,8 @@ internal class Aloud
     {
 
         Dictionary<sound, string> wavFilePaths = new Dictionary<sound, string>();
-        wavFilePaths.Add(sound.crash, "C:\\Users\\matth\\source\\repos\\Aloud\\Aloud\\SampleData\\Drums\\crash-trimmed.wav");
-        wavFilePaths.Add(sound.suck, "C:\\Users\\matth\\source\\repos\\Aloud\\Aloud\\SampleData\\particle_suck2.wav");
+        wavFilePaths.Add(sound.crash, ".\\SampleData\\Drums\\crash-trimmed.wav");
+        wavFilePaths.Add(sound.suck, ".\\SampleData\\particle_suck2.wav");
 
         string wavFile = wavFilePaths[sound];
 
